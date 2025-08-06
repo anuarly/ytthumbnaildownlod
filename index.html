@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>YT Thumbnail Downloader - Free & HD | ytthumbnaildownlod.com</title>
+    <meta name="description" content="Quickly and easily download high-quality YouTube video thumbnails in HD, SD, and more formats for free. Just paste the video URL and get your thumbnail. Perfect for content creators and designers.">
+    <meta name="keywords" content="youtube thumbnail downloader, download youtube thumbnail, yt thumbnail downloader, get youtube thumbnail, youtube thumbnail grabber, hd youtube thumbnail, free thumbnail downloader, online youtube thumbnail saver, ytthumbnaildownlod.com">
+    <meta name="author" content="ytthumbnaildownlod.com">
+    <link rel="canonical" href="https://ytthumbnaildownlod.com">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ytthumbnaildownlod.com/">
+    <meta property="og:title" content="YT Thumbnail Downloader - Free & HD | ytthumbnaildownlod.com">
+    <meta property="og:description" content="The easiest way to download any YouTube video thumbnail in full HD quality for free. Fast, reliable, and no software needed.">
+    <meta property="og:image" content="https://ytthumbnaildownlod.com/og-image.jpg"> <!-- You should create and upload an OG image to this path -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ytthumbnaildownlod.com/">
+    <meta property="twitter:title" content="YT Thumbnail Downloader - Free & HD | ytthumbnaildownlod.com">
+    <meta property="twitter:description" content="The easiest way to download any YouTube video thumbnail in full HD quality for free. Fast, reliable, and no software needed.">
+    <meta property="twitter:image" content="https://ytthumbnaildownlod.com/og-image.jpg"> <!-- You should create and upload an OG image to this path -->
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⬇️</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#FF0000',
+                            'hover': '#CC0000'
+                        },
+                        secondary: '#282828',
+                        light: '#F8F9FA',
+                        dark: '#121212',
+                        'dark-secondary': '#1E1E1E'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Theme switcher script -->
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        } else {
+          document.documentElement.classList.remove('dark')
+        }
+    </script>
+
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-light dark:bg-dark text-gray-800 dark:text-gray-200 antialiased transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
