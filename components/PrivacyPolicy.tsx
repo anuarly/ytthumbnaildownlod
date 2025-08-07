@@ -8,7 +8,7 @@ const PrivacyPolicy: React.FC = () => {
                 <div className="max-w-4xl mx-auto">
                     <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-6 text-center">Privacy Policy</h2>
                     <div className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
-                        <p><strong>Last updated: [Date]</strong></p>
+                        <p><strong>Last updated: [August 6, 2025]</strong></p>
                         <p>
                             Welcome to ytthumbnaildownlod.com. We respect your privacy and are committed to protecting it. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website.
                         </p>

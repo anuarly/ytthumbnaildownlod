@@ -8,7 +8,7 @@ const TermsOfService: React.FC = () => {
                 <div className="max-w-4xl mx-auto">
                     <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-6 text-center">Terms of Service</h2>
                      <div className="prose dark:prose-invert max-w-none text-gray-700 dark:text-gray-300">
-                        <p><strong>Last updated: [Date]</strong></p>
+                        <p><strong>Last updated: [August 6, 2025]</strong></p>
                         <p>
                            By using the ytthumbnaildownlod.com website ("Service"), you are agreeing to be bound by the following terms and conditions ("Terms of Service").
                         </p>
