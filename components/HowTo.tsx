@@ -49,7 +49,7 @@ const HowTo: React.FC = () => {
                         </div>
                         <div className="pb-8">
                             <p className="mb-2 text-xl font-bold text-gray-900 dark:text-white">Download Your Thumbnail</p>
-                            <p className="text-gray-600 dark:text-gray-400">Click 'Fetch' and we'll show you all available thumbnail sizes. Choose the one you need and click 'Download'."</p>
+                            <p className="text-gray-600 dark:text-gray-400">Click 'Get Thumbnails' and we'll show you all available thumbnail sizes. Choose the one you need and click 'Download'."</p>
                         </div>
                     </div>
                 </div>

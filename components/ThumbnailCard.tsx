@@ -5,9 +5,10 @@ import { Thumbnail } from '../types';
 interface ThumbnailCardProps {
     videoId: string;
     thumbnail: Thumbnail;
+    index: number;
 }
 
-const ThumbnailCard: React.FC<ThumbnailCardProps> = ({ videoId, thumbnail }) => {
+const ThumbnailCard: React.FC<ThumbnailCardProps> = ({ videoId, thumbnail, index }) => {
     const imageUrl = `https://i.ytimg.com/vi/${videoId}/${thumbnail.code}.jpg`;
     const [isDownloading, setIsDownloading] = useState(false);
     const [imageError, setImageError] = useState(false);
@@ -40,23 +41,30 @@ const ThumbnailCard: React.FC<ThumbnailCardProps> = ({ videoId, thumbnail }) => 
         setImageError(true);
     };
 
+    const animationDelay = `${index * 75}ms`;
+
     if (imageError) {
-        return (
-            <div className="bg-white dark:bg-dark-secondary rounded-lg shadow-md p-4 flex flex-col items-center justify-center text-center h-full">
-                 <h4 className="text-lg font-bold text-gray-800 dark:text-white">{thumbnail.quality}</h4>
-                <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">{thumbnail.resolution}</p>
-                 <div className="w-full aspect-video bg-gray-200 dark:bg-gray-700 flex items-center justify-center rounded-md mb-4">
-                    <p className="text-gray-500 dark:text-gray-400">Not Available</p>
-                </div>
-                 <button disabled className="w-full px-4 py-2 bg-gray-400 text-white font-semibold rounded-md cursor-not-allowed">
-                    Unavailable
-                </button>
-            </div>
-        );
+        return null; // Don't render a card if the image doesn't exist
     }
 
     return (
-        <div className="bg-white dark:bg-dark-secondary rounded-lg shadow-md p-4 flex flex-col text-center transition-transform transform hover:-translate-y-1">
+        <div 
+            className="bg-white dark:bg-dark-secondary rounded-lg shadow-md p-4 flex flex-col text-center transition-transform transform hover:-translate-y-1 opacity-0 animate-fade-in"
+            style={{ animationFillMode: 'forwards', animationDelay }}
+        >
+            <style>
+                {`
+                    @keyframes fade-in {
+                        from { opacity: 0; transform: translateY(10px); }
+                        to { opacity: 1; transform: translateY(0); }
+                    }
+                    .animate-fade-in {
+                        animation-name: fade-in;
+                        animation-duration: 0.5s;
+                        animation-timing-function: ease-out;
+                    }
+                `}
+            </style>
             <h4 className="text-lg font-bold text-gray-800 dark:text-white">{thumbnail.quality}</h4>
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">{thumbnail.resolution}</p>
             <div className="w-full aspect-video bg-gray-200 dark:bg-gray-700 rounded-md mb-4 overflow-hidden">
